@@ -34,6 +34,9 @@
 
   /* ====== Profile ====== */
   .profilePhoto { margin-bottom: 60px !important; }
+  @media only screen and (min-width: 1025px) {
+    .profilePhoto img { margin-top: 20px; } /* align photo top with the name */
+  }
 
   /* ====== Publications: robust per-paper flex row (thumbnail + body always top-aligned) ====== */
   .mainContent .section2 { margin-top: 30px; }
@@ -90,8 +93,6 @@
 <!-- Header content -->
 <header>
   <div class="profilePhoto">
-	<br>
-	<br>
     <img src="AboutPageAssets/images/profile_square.jpg" alt="Sunyoung Jung" width="263"> </div>
 
   <!-- Identity details -->
